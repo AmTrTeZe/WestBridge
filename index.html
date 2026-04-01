@@ -1,124 +1,134 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>WestBridge Public Affairs — Relations institutionnelles et affaires publiques</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WestBridge Public Affairs — Relations institutionnelles et affaires publiques</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<!-- NAV -->
+<!-- ════════════════════════════════════════════════
+     NAVIGATION
+════════════════════════════════════════════════ -->
 <nav id="nav">
   <a href="#hero" class="nav-logo">
     Westbridge
-    <span>Public Affairs</span>
+    <span class="nav-logo-sub">Public Affairs</span>
   </a>
   <ul class="nav-links">
-    <li><a href="#cabinet"       data-section="cabinet">Le cabinet</a></li>
-    <li><a href="#expertises"    data-section="expertises">Expertises</a></li>
-    <li><a href="#secteurs"      data-section="secteurs">Secteurs</a></li>
-    <li><a href="#missions"      data-section="missions">Références</a></li>
-    <li><a href="#contact"       data-section="contact" class="nav-cta">Nous contacter</a></li>
+    <li><a href="#cabinet"    data-section="cabinet">Le cabinet</a></li>
+    <li><a href="#expertises" data-section="expertises">Expertises</a></li>
+    <li><a href="#secteurs"   data-section="secteurs">Secteurs</a></li>
+    <li><a href="#missions"   data-section="missions">Références</a></li>
+    <li><a href="#contact"    data-section="contact" class="nav-cta">Nous contacter</a></li>
   </ul>
 </nav>
 
-<!-- HERO -->
+<!-- ════════════════════════════════════════════════
+     HERO
+════════════════════════════════════════════════ -->
 <section id="hero">
-  <img class="hero-img" src="hero.jpg" alt="WestBridge Public Affairs">
+  <img class="hero-img" src="hero.jpg" alt="WestBridge Public Affairs — Abidjan">
   <div class="hero-overlay"></div>
   <div class="hero-content">
     <div class="hero-tag">Relations institutionnelles &amp; affaires publiques</div>
     <h1 class="hero-title">
       <span class="line"><span class="line-inner">Conseiller et</span></span>
       <span class="line"><span class="line-inner">accompagner</span></span>
-      <span class="line"><span class="line-inner" style="font-style:italic;color:rgba(255,255,255,0.48);">en Côte d'Ivoire</span></span>
+      <span class="line"><span class="line-inner" style="font-style:italic;color:rgba(255,255,255,0.46);">en Côte d'Ivoire</span></span>
       <span class="line"><span class="line-inner">et en zone OHADA</span></span>
     </h1>
     <p class="hero-sub">Structurer les démarches, coordonner les échanges avec les parties prenantes pertinentes pour faire avancer les dossiers avec méthode, discrétion et rigueur.</p>
     <div class="hero-cta-row">
       <a href="#contact" class="btn-primary">Discuter de votre projet</a>
-      <a href="#cabinet" class="btn-ghost">Découvrir le cabinet</a>
+      <a href="#cabinet" class="btn-ghost">Découvrir le cabinet <span class="arrow">→</span></a>
     </div>
   </div>
 </section>
 
-<hr class="divider-anim" data-anim-line>
+<hr class="hr-anim">
 
-<!-- LE CABINET -->
-<section id="cabinet">
-  <div class="col-left">
-    <div class="section-label" data-anim="fade-up">Le cabinet</div>
-    <h2 class="display-heading" data-anim="clip">Un cabinet<br><em>indépendant</em><br>basé à Abidjan</h2>
-  </div>
-  <div class="col-right">
+<!-- ════════════════════════════════════════════════
+     LE CABINET
+════════════════════════════════════════════════ -->
+<section id="cabinet" class="section">
+  <div class="cabinet-grid">
+    <div class="cabinet-sticky">
+      <div class="section-label a-fade-up">Le cabinet</div>
+      <h2 class="display-heading a-clip">Un cabinet<br><em>indépendant</em><br>basé à Abidjan</h2>
+    </div>
     <div class="body-text">
-      <p data-anim="fade-up" data-delay="1">WestBridge Public Affairs est un cabinet indépendant basé à Abidjan, spécialisé dans les relations institutionnelles et les affaires publiques. Nous accompagnons les investisseurs internationaux, les promoteurs de projets et les entreprises étrangères dans la préparation, l'implantation et le développement de leurs activités en Côte d'Ivoire et dans l'espace OHADA.</p>
-      <p data-anim="fade-up" data-delay="2">Notre équipe réunit des avocats, juristes d'affaires et des spécialistes de l'environnement institutionnel pour vous fournir une connaissance concrète des cadres juridiques, des procédures administratives et réglementaires, des dynamiques sectorielles et des cercles de décision pertinents. Nous mobilisons également, selon les mandats, un réseau de partenaires composé d'avocats OHADA, d'experts sectoriels, d'analystes et de spécialistes du financement de projets.</p>
-      <p data-anim="fade-up" data-delay="3">Cette complémentarité nous permet d'intervenir sur les dimensions réglementaires, administratives, institutionnelles et stratégiques des projets, de structurer les démarches, de coordonner les échanges avec les parties prenantes pertinentes et de faire avancer les dossiers ou débloquer une situation avec méthode, discrétion et rigueur.</p>
+      <p class="a-fade-up d1">WestBridge Public Affairs est un cabinet indépendant basé à Abidjan, spécialisé dans les relations institutionnelles et les affaires publiques. Nous accompagnons les investisseurs internationaux, les promoteurs de projets et les entreprises étrangères dans la préparation, l'implantation et le développement de leurs activités en Côte d'Ivoire et dans l'espace OHADA.</p>
+      <p class="a-fade-up d2">Notre équipe réunit des avocats, juristes d'affaires et des spécialistes de l'environnement institutionnel pour vous fournir une connaissance concrète des cadres juridiques, des procédures administratives et réglementaires, des dynamiques sectorielles et des cercles de décision pertinents. Nous mobilisons également, selon les mandats, un réseau de partenaires composé d'avocats OHADA, d'experts sectoriels, d'analystes et de spécialistes du financement de projets.</p>
+      <p class="a-fade-up d3">Cette complémentarité nous permet d'intervenir sur les dimensions réglementaires, administratives, institutionnelles et stratégiques des projets, de structurer les démarches, de coordonner les échanges avec les parties prenantes pertinentes et de faire avancer les dossiers ou débloquer une situation avec méthode, discrétion et rigueur.</p>
     </div>
   </div>
 </section>
 
-<hr class="divider-anim" data-anim-line>
+<hr class="hr-anim">
 
-<!-- POSITIONNEMENT -->
-<section id="positionnement">
-  <div class="section-label" data-anim="fade-up">Notre positionnement</div>
-  <h2 class="display-heading" data-anim="clip" style="max-width:700px;">La qualité d'un projet<br><em>ne suffit pas toujours.</em></h2>
-  <p class="pos-intro" data-anim="fade-up" data-delay="1">Dans de nombreux cas, il faut aussi maîtriser les attentes administratives, comprendre les logiques institutionnelles, engager les bons interlocuteurs aux niveaux de décision pertinents, organiser les démarches dans le bon ordre et maintenir, dans la durée, un dialogue de qualité avec les parties prenantes concernées.</p>
+<!-- ════════════════════════════════════════════════
+     POSITIONNEMENT
+════════════════════════════════════════════════ -->
+<section id="positionnement" class="section bg-dark">
+  <div class="section-label dark a-fade-up">Notre positionnement</div>
+  <h2 class="display-heading dark a-clip" style="max-width:700px;">La qualité d'un projet<br><em>ne suffit pas toujours.</em></h2>
+  <p class="pos-intro a-fade-up d1">Dans de nombreux cas, il faut aussi maîtriser les attentes administratives, comprendre les logiques institutionnelles, engager les bons interlocuteurs aux niveaux de décision pertinents, organiser les démarches dans le bon ordre et maintenir, dans la durée, un dialogue de qualité avec les parties prenantes concernées.</p>
   <div class="pos-grid">
-    <div class="pos-item" data-anim="scale" data-delay="1">
+    <div class="pos-item a-scale d1">
       <h3>Maîtrise des cadres réglementaires</h3>
       <p>Notre connaissance des exigences administratives, des cadres réglementaires et des circuits de traitement permet à nos clients d'aborder leurs démarches dans de meilleures conditions, avec des dossiers plus solides, mieux préparés et plus recevables.</p>
     </div>
-    <div class="pos-item" data-anim="scale" data-delay="2">
+    <div class="pos-item a-scale d2">
       <h3>Capacité réelle à faire avancer les dossiers</h3>
       <p>Notre expérience de terrain et notre connaissance concrète des rouages administratifs et institutionnels nous permettent d'identifier les points de blocage, de structurer les échanges avec les bons interlocuteurs et de faire avancer les dossiers dans de meilleures conditions.</p>
     </div>
-    <div class="pos-item" data-anim="scale" data-delay="3">
+    <div class="pos-item a-scale d3">
       <h3>Aptitude à agir sur l'environnement réglementaire</h3>
       <p>Certains projets ne sont pas seulement freinés par une procédure, mais par un cadre réglementaire inadapté. Nous accompagnons nos clients dans la compréhension de cet environnement et le travail avec les parties prenantes pour faire évoluer les textes ou les positions sectorielles.</p>
     </div>
-    <div class="pos-item" data-anim="scale" data-delay="4">
+    <div class="pos-item a-scale d4">
       <h3>Approche orientée résultats</h3>
       <p>Notre accompagnement vise à soutenir l'implantation, le développement et l'ancrage durable de nos clients en Côte d'Ivoire, en combinant lecture du marché, intelligence institutionnelle, préparation des démarches et appui à l'exécution.</p>
     </div>
-    <div class="pos-item" style="grid-column: span 2;" data-anim="scale" data-delay="5">
+    <div class="pos-item pos-wide a-scale d5">
       <h3>Pratique active de l'influence et de la notoriété</h3>
       <p>Dans certains secteurs, il ne suffit pas d'avoir un bon dossier. Il faut aussi être identifié, compris et crédible auprès des bonnes parties prenantes au bon moment. Nous aidons nos clients à structurer leur présence, à travailler leur influence et à développer leur notoriété institutionnelle afin d'être dans le top of mind lorsque les décisions se préparent et que les marchés se structurent.</p>
     </div>
   </div>
 </section>
 
-<!-- EXPERTISES -->
-<section id="expertises">
-  <div class="section-label" data-anim="fade-up">Nos expertises</div>
-  <h2 class="display-heading" data-anim="clip">Ce que nous<br><em>faisons concrètement</em></h2>
-  <div style="margin-top:64px;">
-    <div class="exp-item" data-anim="fade-up" data-delay="1">
+<!-- ════════════════════════════════════════════════
+     EXPERTISES
+════════════════════════════════════════════════ -->
+<section id="expertises" class="section">
+  <div class="section-label a-fade-up">Nos expertises</div>
+  <h2 class="display-heading a-clip">Ce que nous<br><em>faisons concrètement</em></h2>
+  <div class="exp-list">
+    <div class="exp-item a-fade-up d1">
       <span class="exp-num">01</span>
       <div class="exp-title">Intelligence économique, veille et préparation de marché</div>
       <div class="exp-body">Analyse du contexte institutionnel, réglementaire, politique et sectoriel — études de marché et diagnostics d'environnement — études concurrentielles — cartographie des parties prenantes et des circuits de décision — identification d'opportunités d'affaires — due diligence et compliance adaptés aux projets.</div>
     </div>
-    <div class="exp-item" data-anim="fade-up" data-delay="2">
+    <div class="exp-item a-fade-up d2">
       <span class="exp-num">02</span>
       <div class="exp-title">Relations institutionnelles, affaires publiques et environnement réglementaire</div>
       <div class="exp-body">Structuration et conduite des échanges avec administrations, agences publiques, autorités sectorielles et décideurs gouvernementaux — préparation des démarches institutionnelles — dialogue avec les autorités compétentes — plaidoyer et accompagnement des évolutions réglementaires.</div>
     </div>
-    <div class="exp-item" data-anim="fade-up" data-delay="3">
+    <div class="exp-item a-fade-up d3">
       <span class="exp-num">03</span>
       <div class="exp-title">Accès aux marchés, appels d'offres et accompagnement des négociations</div>
       <div class="exp-body">Analyse des marchés souverains ou régulés — décryptage des appels d'offres — identification des acteurs, partenaires et centres de décision — adaptation de l'offre aux exigences locales — structuration de consortiums — préparation des négociations et suivi des échanges.</div>
     </div>
-    <div class="exp-item" data-anim="fade-up" data-delay="4">
+    <div class="exp-item a-fade-up d4">
       <span class="exp-num">04</span>
       <div class="exp-title">Développement des affaires, partenariats et financements</div>
       <div class="exp-body">Identification de partenaires commerciaux, industriels ou institutionnels — préparation des approches investisseurs — structuration du dialogue avec les bailleurs et partenaires de financement — accompagnement des implantations — qualification de projets stratégiques.</div>
     </div>
-    <div class="exp-item" data-anim="fade-up" data-delay="5">
+    <div class="exp-item a-fade-up d5">
       <span class="exp-num">05</span>
       <div class="exp-title">Influence, notoriété, ancrage territorial et situations sensibles</div>
       <div class="exp-body">Stratégie d'influence et de notoriété — relations médias — préparation des dirigeants — media training — concertation avec les parties prenantes locales — amélioration de l'acceptabilité des projets — communication de crise — cartographie des risques.</div>
@@ -126,72 +136,76 @@
   </div>
 </section>
 
-<hr class="divider-anim" data-anim-line>
+<hr class="hr-anim">
 
-<!-- SECTEURS -->
-<section id="secteurs">
-  <div class="section-label" data-anim="fade-up">Secteurs d'intervention</div>
-  <h2 class="display-heading" data-anim="clip">Là où l'environnement<br><em>conditionne</em> la réussite</h2>
+<!-- ════════════════════════════════════════════════
+     SECTEURS
+════════════════════════════════════════════════ -->
+<section id="secteurs" class="section bg-light">
+  <div class="section-label a-fade-up">Secteurs d'intervention</div>
+  <h2 class="display-heading a-clip">Là où l'environnement<br><em>conditionne</em> la réussite</h2>
   <div class="secteurs-grid">
-    <div class="secteur-card" data-anim="scale" data-delay="1">
+    <div class="secteur-card a-scale d1">
       <div class="secteur-name">Énergie &amp; transition énergétique</div>
       <div class="secteur-eco">Solaire, biomasse, hydroélectricité, PPA, financement de projets.<br><em>ANARE-CI · CIE · SOGEPE · AFD · Proparco · IFC</em></div>
     </div>
-    <div class="secteur-card" data-anim="scale" data-delay="2">
+    <div class="secteur-card a-scale d2">
       <div class="secteur-name">Infrastructures &amp; BTP</div>
       <div class="secteur-eco">Contrats EPC, concessions, marchés publics, mobilité, ouvrages structurants.<br><em>Min. Infrastructures · FER · AGEROUTE</em></div>
     </div>
-    <div class="secteur-card" data-anim="scale" data-delay="3">
+    <div class="secteur-card a-scale d3">
       <div class="secteur-name">Télécommunications &amp; numérique</div>
       <div class="secteur-eco">Licences, régulation sectorielle, fintech, mobile money, cybersécurité, protection des données.<br><em>ARTCI</em></div>
     </div>
-    <div class="secteur-card" data-anim="scale" data-delay="4">
+    <div class="secteur-card a-scale d4">
       <div class="secteur-name">Agro-industrie &amp; aquaculture</div>
       <div class="secteur-eco">Café-cacao, hévéa, anacarde, transformation et structuration de chaînes de valeur.<br><em>CCC · FIRCA · ANADER</em></div>
     </div>
-    <div class="secteur-card" data-anim="scale" data-delay="5">
+    <div class="secteur-card a-scale d5">
       <div class="secteur-name">Santé &amp; industrie pharmaceutique</div>
       <div class="secteur-eco">Enregistrements, marchés hospitaliers, chaîne d'approvisionnement médicale, environnement régulé.<br><em>Min. de la Santé · DPM</em></div>
     </div>
-    <div class="secteur-card" data-anim="scale" data-delay="6">
+    <div class="secteur-card a-scale d6">
       <div class="secteur-name">Services financiers</div>
       <div class="secteur-eco">Financement DFI, blended finance, obligations vertes, structuration de projets.<br><em>BCEAO · Banque mondiale · BAD · BOAD</em></div>
     </div>
-    <div class="secteur-card" data-anim="scale" data-delay="7">
+    <div class="secteur-card a-scale d7">
       <div class="secteur-name">Immobilier &amp; développement urbain</div>
       <div class="secteur-eco">Permis, autorisations, conventions de construction, zones économiques spéciales.</div>
     </div>
-    <div class="secteur-card" data-anim="scale" data-delay="8">
+    <div class="secteur-card a-scale d8">
       <div class="secteur-name">Secteurs sensibles</div>
       <div class="secteur-eco">Mandats nécessitant un haut niveau de discrétion, de conformité et de maîtrise de l'environnement institutionnel.</div>
     </div>
   </div>
 </section>
 
-<hr class="divider-anim" data-anim-line>
+<hr class="hr-anim">
 
-<!-- MISSIONS -->
-<section id="missions">
-  <div class="section-label" data-anim="fade-up">Exemples de missions réalisées</div>
-  <h2 class="display-heading" data-anim="clip" style="max-width:600px;">Des références<br><em>présentées</em> avec discrétion</h2>
-  <p data-anim="fade-up" data-delay="1" style="margin-top:20px; font-size:13px; color:var(--grey-mid); max-width:580px; line-height:1.85;">Par respect de la confidentialité de nos clients, nous présentons nos références sous forme anonymisée. Des références nominatives peuvent être communiquées dans le cadre d'un processus de sélection, sous couvert d'un accord de confidentialité.</p>
+<!-- ════════════════════════════════════════════════
+     MISSIONS
+════════════════════════════════════════════════ -->
+<section id="missions" class="section">
+  <div class="section-label a-fade-up">Exemples de missions réalisées</div>
+  <h2 class="display-heading a-clip" style="max-width:600px;">Des références<br><em>présentées</em> avec discrétion</h2>
+  <p class="a-fade-up d1" style="margin-top:20px; font-size:13px; color:var(--grey-mid); max-width:580px; line-height:1.85;">Par respect de la confidentialité de nos clients, nous présentons nos références sous forme anonymisée. Des références nominatives peuvent être communiquées dans le cadre d'un processus de sélection, sous couvert d'un accord de confidentialité.</p>
   <div class="missions-grid">
-    <div class="mission-card" data-anim="fade-up" data-delay="1">
+    <div class="mission-card a-fade-up d1">
       <div class="mission-tag">Énergie solaire</div>
       <div class="mission-title">Positionnement institutionnel — développeur européen</div>
       <div class="mission-body">Accompagnement d'un développeur européen dans la préparation de son positionnement institutionnel en Côte d'Ivoire. La mission a couvert la cartographie des offtakers industriels, la lecture du cadre sectoriel, la structuration de la stratégie d'engagement et l'organisation du dialogue avec les parties prenantes pertinentes.</div>
     </div>
-    <div class="mission-card" data-anim="fade-up" data-delay="2">
+    <div class="mission-card a-fade-up d2">
       <div class="mission-tag">Technologies critiques</div>
       <div class="mission-title">Dispositif contractuel et institutionnel — entreprise technologique</div>
       <div class="mission-body">Structuration d'un dispositif contractuel et institutionnel pour une entreprise technologique opérant sur un segment sensible. L'intervention a porté sur le cadrage contractuel, la sécurisation documentaire et la préparation d'un dialogue bilingue avec les parties prenantes concernées.</div>
     </div>
-    <div class="mission-card" data-anim="fade-up" data-delay="3">
+    <div class="mission-card a-fade-up d3">
       <div class="mission-tag">Secteur souverain</div>
       <div class="mission-title">Stratégie d'engagement institutionnel — périmètre sensible</div>
       <div class="mission-body">Conception d'une stratégie d'engagement institutionnel pour un opérateur intervenant sur un périmètre sensible. La mission a consisté à structurer les étapes d'intervention, documenter les interactions sensibles et aligner l'approche avec les exigences de conformité applicables au client.</div>
     </div>
-    <div class="mission-card" data-anim="fade-up" data-delay="4">
+    <div class="mission-card a-fade-up d4">
       <div class="mission-tag">Retail technology</div>
       <div class="mission-title">Stratégie d'entrée marché — scale-up européenne en Afrique francophone</div>
       <div class="mission-body">Étude de marché Maroc / Côte d'Ivoire, cartographie d'options de partenariat, préparation du positionnement institutionnel et appui bilingue aux démarches de présentation.</div>
@@ -199,81 +213,85 @@
   </div>
 </section>
 
-<hr class="divider-anim" data-anim-line>
+<hr class="hr-anim">
 
-<!-- MODE -->
-<section id="mode">
-  <div class="section-label" data-anim="fade-up">Mode d'intervention</div>
-  <h2 class="display-heading" data-anim="clip">Une flexibilité<br><em>adaptée à vos besoins</em></h2>
-  <div style="margin-top:64px;">
-    <div class="mode-item" data-anim="fade-left" data-delay="1">
+<!-- ════════════════════════════════════════════════
+     MODE D'INTERVENTION
+════════════════════════════════════════════════ -->
+<section id="mode" class="section bg-dark">
+  <div class="section-label dark a-fade-up">Mode d'intervention</div>
+  <h2 class="display-heading dark a-clip">Une flexibilité<br><em>adaptée à vos besoins</em></h2>
+  <div class="mode-list">
+    <div class="mode-item a-fade-left d1">
       <div class="mode-name">Appui ponctuel</div>
       <div class="mode-desc">Pour une problématique précise, une démarche ciblée ou un besoin particulier — une intervention rapide, structurée et efficace.</div>
     </div>
-    <div class="mode-item" data-anim="fade-left" data-delay="2">
+    <div class="mode-item a-fade-left d2">
       <div class="mode-name">Mission dédiée</div>
       <div class="mode-desc">Pour accompagner un projet sur une période définie, avec un périmètre, des objectifs et des livrables clairement établis.</div>
     </div>
-    <div class="mode-item" data-anim="fade-left" data-delay="3">
+    <div class="mode-item a-fade-left d3">
       <div class="mode-name">Accompagnement dans la durée</div>
       <div class="mode-desc">Pour les acteurs qui souhaitent disposer d'un appui régulier en Côte d'Ivoire dans la conduite de leurs démarches, le suivi de leurs enjeux et le développement de leurs activités.</div>
     </div>
-    <div class="mode-item" data-anim="fade-left" data-delay="4">
+    <div class="mode-item a-fade-left d4">
       <div class="mode-name">Intervention en marque blanche</div>
       <div class="mode-desc">WestBridge Public Affairs peut également intervenir en appui de cabinets d'avocats, de conseils financiers, de cabinets de stratégie ou d'autres structures recherchant un partenaire local rigoureux et discret.</div>
     </div>
   </div>
 </section>
 
-<!-- ENGAGEMENTS -->
-<section id="engagements">
-  <div class="section-label" data-anim="fade-up">Nos engagements</div>
-  <h2 class="display-heading" data-anim="clip">Les principes qui<br><em>guident nos mandats</em></h2>
+<!-- ════════════════════════════════════════════════
+     ENGAGEMENTS
+════════════════════════════════════════════════ -->
+<section id="engagements" class="section">
+  <div class="section-label a-fade-up">Nos engagements</div>
+  <h2 class="display-heading a-clip">Les principes qui<br><em>guident nos mandats</em></h2>
   <div class="engagements-grid">
-    <div class="engagement-item" data-anim="fade-up" data-delay="1">
+    <div class="engagement-item a-fade-up d1">
       <div class="engagement-title">Conformité et intégrité</div>
       <div class="engagement-body">Nous conduisons nos missions dans le respect des réglementations applicables et des standards internationaux d'intégrité et de prévention de la corruption, notamment FCPA, Sapin II et UK Bribery Act, dans le cadre de mandats documentés et auditables.</div>
     </div>
-    <div class="engagement-item" data-anim="fade-up" data-delay="2">
+    <div class="engagement-item a-fade-up d2">
       <div class="engagement-title">Confidentialité et discrétion</div>
       <div class="engagement-body">Nous accordons une attention particulière à la confidentialité des informations, des échanges et des éléments sensibles qui nous sont confiés. Nos interventions sont menées avec la discrétion requise à chaque étape du projet.</div>
     </div>
-    <div class="engagement-item" data-anim="fade-up" data-delay="3">
+    <div class="engagement-item a-fade-up d3">
       <div class="engagement-title">Clarté d'exécution</div>
       <div class="engagement-body">Nous privilégions une organisation agile, un interlocuteur identifié, des livrables précis et un suivi rigoureux. Notre objectif est d'apporter à nos clients des solutions concrètes, lisibles et directement exploitables.</div>
     </div>
-    <div class="engagement-item" data-anim="fade-up" data-delay="4">
+    <div class="engagement-item a-fade-up d4">
       <div class="engagement-title">Engagement dans la durée</div>
       <div class="engagement-body">Nous construisons des relations de travail fondées sur la compréhension des enjeux, la qualité d'exécution et la constance de l'accompagnement.</div>
     </div>
   </div>
 </section>
 
-<!-- CONTACT -->
+<!-- ════════════════════════════════════════════════
+     CONTACT
+════════════════════════════════════════════════ -->
 <section id="contact">
   <div class="contact-inner">
-    <div data-anim="clip">
-      <h2 class="contact-headline">
-        Discutons<br>de votre<br><em>projet.</em>
-      </h2>
+    <div class="a-clip">
+      <h2 class="contact-headline">Discutons<br>de votre<br><em>projet.</em></h2>
       <a href="mailto:contact@comoepartners.com" class="contact-btn">Écrire au cabinet</a>
       <p class="contact-reply">Un associé vous répondra sous 48 heures.</p>
     </div>
-    <div data-anim="fade-up" data-delay="2">
+    <div class="a-fade-up d2">
       <div class="contact-block">
-        <div class="contact-label">Adresse</div>
-        <div class="contact-value">Abidjan-Plateau, Immeuble BORG<br>08 BP 406 Abidjan 08<br>Côte d'Ivoire</div>
+        <div class="contact-lbl">Adresse</div>
+        <div class="contact-val">Abidjan-Plateau, Immeuble BORG<br>08 BP 406 Abidjan 08<br>Côte d'Ivoire</div>
       </div>
       <div class="contact-block">
-        <div class="contact-label">Contact</div>
-        <div class="contact-value">
+        <div class="contact-lbl">Contact</div>
+        <div class="contact-val">
           <a href="mailto:contact@comoepartners.com">contact@comoepartners.com</a><br>
           <a href="http://www.comoepartners.com" target="_blank">www.comoepartners.com</a>
         </div>
       </div>
       <div class="contact-block">
-        <div class="contact-label">Domaine d'intervention</div>
-        <div class="contact-value">Côte d'Ivoire — Espace OHADA</div>
+        <div class="contact-lbl">Domaine d'intervention</div>
+        <div class="contact-val">Côte d'Ivoire — Espace OHADA</div>
       </div>
     </div>
   </div>

@@ -1,76 +1,71 @@
-/* ══════════════════════════════════════════
-   1. NAV — scroll shrink
-══════════════════════════════════════════ */
-const nav = document.getElementById('nav');
-window.addEventListener('scroll', () => {
-  nav.classList.toggle('scrolled', window.scrollY > 60);
-}, { passive: true });
+/* =====================================================
+   WESTBRIDGE PUBLIC AFFAIRS — script.js
+   ===================================================== */
 
-/* ══════════════════════════════════════════
-   2. ACTIVE NAV LINK — IntersectionObserver on sections
-══════════════════════════════════════════ */
-const sections   = document.querySelectorAll('section[id]');
-const navAnchors = document.querySelectorAll('.nav-links a[data-section]');
+(function () {
+  'use strict';
 
-const sectionMap = {};
-navAnchors.forEach(a => { sectionMap[a.dataset.section] = a; });
-
-const setActive = (id) => {
-  navAnchors.forEach(a => a.classList.remove('active'));
-  if (sectionMap[id]) sectionMap[id].classList.add('active');
-};
-
-// Use a root margin that fires when section top is near the nav
-const navObserver = new IntersectionObserver((entries) => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      setActive(entry.target.id);
+  /* ---------------------------------------------------
+     1. NAV — shrink on scroll
+  --------------------------------------------------- */
+  var nav = document.getElementById('nav');
+  window.addEventListener('scroll', function () {
+    if (window.scrollY > 60) {
+      nav.classList.add('scrolled');
+    } else {
+      nav.classList.remove('scrolled');
     }
+  }, { passive: true });
+
+  /* ---------------------------------------------------
+     2. ACTIVE NAV LINK — highlight current section
+  --------------------------------------------------- */
+  var sections   = document.querySelectorAll('section[id]');
+  var navLinks   = document.querySelectorAll('.nav-links a[data-section]');
+  var sectionMap = {};
+
+  navLinks.forEach(function (a) {
+    sectionMap[a.dataset.section] = a;
   });
-}, {
-  rootMargin: '-20% 0px -60% 0px',
-  threshold: 0
-});
 
-sections.forEach(s => navObserver.observe(s));
+  function setActive(id) {
+    navLinks.forEach(function (a) { a.classList.remove('active'); });
+    if (sectionMap[id]) { sectionMap[id].classList.add('active'); }
+  }
 
-/* ══════════════════════════════════════════
-   3. SCROLL ANIMATIONS
-══════════════════════════════════════════ */
-const animEls = document.querySelectorAll('[data-anim]');
-
-const animObserver = new IntersectionObserver((entries) => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      entry.target.classList.add('is-visible');
-      animObserver.unobserve(entry.target);
-    }
+  /* Fire when ≥20% of section is visible — wide rootMargin catches it early */
+  var navObserver = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (entry.isIntersecting) {
+        setActive(entry.target.id);
+      }
+    });
+  }, {
+    rootMargin: '-15% 0px -60% 0px',
+    threshold: 0
   });
-}, {
-  threshold: 0.1,
-  rootMargin: '0px 0px -60px 0px'
-});
 
-animEls.forEach(el => animObserver.observe(el));
+  sections.forEach(function (s) { navObserver.observe(s); });
 
-/* ══════════════════════════════════════════
-   4. SECTION LABEL — line grow (::before via class)
-══════════════════════════════════════════ */
-// Already handled by animObserver adding .is-visible which triggers ::before width transition
+  /* ---------------------------------------------------
+     3. SCROLL-REVEAL — generic animated elements
+  --------------------------------------------------- */
+  var animEls = document.querySelectorAll(
+    '.a-fade-up, .a-fade-left, .a-clip, .a-scale, .section-label, .hr-anim, .engagement-item'
+  );
 
-/* ══════════════════════════════════════════
-   5. ANIMATED DIVIDERS
-══════════════════════════════════════════ */
-const dividers = document.querySelectorAll('.divider-anim');
-const divObs = new IntersectionObserver((entries) => {
-  entries.forEach(e => {
-    if (e.isIntersecting) { e.target.classList.add('is-visible'); divObs.unobserve(e.target); }
+  var revealObserver = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        revealObserver.unobserve(entry.target);
+      }
+    });
+  }, {
+    threshold: 0.08,
+    rootMargin: '0px 0px -50px 0px'
   });
-}, { threshold: 0.5 });
-dividers.forEach(d => divObs.observe(d));
 
-/* ══════════════════════════════════════════
-   6. ENGAGEMENT items — line appear via .is-visible
-══════════════════════════════════════════ */
-// engagement-item already has data-anim="fade-up", the ::before
-// transition is also conditioned on .is-visible, handled above.
+  animEls.forEach(function (el) { revealObserver.observe(el); });
+
+})();
